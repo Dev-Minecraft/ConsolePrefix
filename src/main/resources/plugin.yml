@@ -1,0 +1,24 @@
+name: ConsolePrefix
+version: 1.0.0
+main: fun.nmtcyt.consoleprefix.ConsolePrefix
+api-version: '1.20'
+author: DuongZX
+description: Configurable server and plugin message prefixes with role-based broadcast commands.
+commands:
+  consoleprefix:
+    description: Manage ConsolePrefix.
+    usage: /consoleprefix <help|reload|info|prefix|setprefix|as>
+    aliases: [cp]
+permissions:
+  consoleprefix.admin:
+    description: Allows reloading and editing prefixes.
+    default: op
+  consoleprefix.use:
+    description: Allows sending prefixed broadcasts.
+    default: op
+  consoleprefix.role.owner:
+    default: false
+  consoleprefix.role.admin:
+    default: false
+  consoleprefix.role.staff:
+    default: false
