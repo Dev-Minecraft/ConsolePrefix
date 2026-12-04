@@ -1,0 +1,18 @@
+settings:
+  use-minimessage: true
+  allow-player-broadcast: false
+  preserve-original-console-logs: true
+
+prefixes:
+  owner: "<gradient:#ff3333:#ff8800>[OWNER]</gradient> "
+  admin: "<gradient:#ff5555:#ff9999>[ADMIN]</gradient> "
+  staff: "<gradient:#aa55ff:#dd88ff>[STAFF]</gradient> "
+  player: "<gray>[PLAYER]</gray> "
+  console: "<gold>[NIGHTMARE]</gold> "
+  server: "<gradient:#ff3333:#ff8800>[NIGHTMARE]</gradient> "
+  plugin: "<gradient:#aa55ff:#dd55ff>[NIGHTMARE-PLUGIN]</gradient> "
+
+messages:
+  no-permission: "<red>Bạn không có quyền dùng lệnh này.</red>"
+  reloaded: "<green>Đã tải lại ConsolePrefix.</green>"
+  usage: "<yellow>Dùng: /cp help</yellow>"
